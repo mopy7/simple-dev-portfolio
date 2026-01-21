@@ -1,0 +1,44 @@
+body {
+  margin: 0;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.header-logo {
+  font-weight: 900;
+}
+
+.nav-list {
+  display: flex;
+  list-style: none;
+  gap: 10px;
+}
+
+.nav-list li {
+  color: gray;
+}
+
+.header-button {
+  color: white;
+  background-color: blue;
+  padding: 4px 8px;
+  border-style: none;
+  border-radius: 5px;
+}
+
+.title-container {
+  display: flex;
+  justify-content: center;
+}
+
+.title-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
