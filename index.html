@@ -5,6 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Simple Developer</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="">
+  <!-- font awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" 
+   integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" 
+   crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
 <body>
   <header class="header">
@@ -20,18 +25,149 @@
 
     <button class="header-button">Get in Touch</button>
   </header>
-  <hr>
 
   <div class="title-container">
     <div class="title-content">
       <h1>Simple Developer</h1>
-      <p>Building clean, efficient solution with modern technologies.</p>
-      <p>Focused on simplicity and quality.</p>
+      <p class="title-text-top">Building clean, efficient solution with modern technologies.</p>
+      <p class="title-text-bottom">Focused on simplicity and quality.</p>
       <div class="title-buttons">
-        <button>View My Work</button>
-        <button>Download Resume</button>
+        <button class="title-button-1">View My Work  <i class="fa-solid fa-arrow-down fa-xs"></i></button>
+        <button class="title-button-2">Download Resume</button>
+      </div>
+      
+      <div class="title-icons">
+        <i class="fa-brands fa-github fa-lg"></i>
+        <i class="fa-brands fa-linkedin-in fa-lg"></i>
+        <i class="fa-regular fa-envelope fa-lg"></i>
       </div>
     </div>
   </div>
+
+  <div class="about-container">
+    <d iv class="about-content">
+      <h2>About Me</h2>
+
+      <div class="about-text-card">
+        <div class="about-text">
+          <p>I'm a passionate developer who believes in the power of simple, clean code.
+            My approach focuses on creating efficient solution that are easy to understand and maintain. 
+          </p>
+          <p>
+            With experience in modern web technologies, I enjoy building application that provide great user experience while maintaining high code quality standards.
+          </p>
+          
+          <div class="about-tags">
+            <div class="tag">Problem Solving</div>
+            <div class="tag">Clean Code</div>
+            <div class="tag">User Experience</div>
+            <div class="tag">Performance</div>
+          </div>
+        </div>
+
+        <div class="about-card">
+          <h3>Quick Stats</h3>
+
+          <div class="about-stats">
+            <div class="left-stats">
+              <p>Experience</p>
+              <p>Projects</p>
+              <p>Focus</p>
+              <p>Location</p>
+            </div>
+
+            <div class="right-stats">
+              <p>3+ Years</p>
+              <p>25+ Completed</p>
+              <p>Web Development</p>
+              <p>Remote</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="skills-container">
+    <div class="skills-content">
+      <h2>Skill & Technologies</h2>
+
+      <div class="skills-cards">
+        <div class="skill">
+          <div class="logo">F</div>
+          <h4>Frontend</h2>
+          <ul class="skill-list">
+            <li>React</li>
+            <li>TypeScript</li>
+            <li>Tailwind CSS</li>
+            <li>Next.js</li>
+          </ul>
+        </div>
+
+        <div class="skill">
+          <div class="logo">B</div>
+          <h4>Backend</h2>
+          <ul class="skill-list">
+            <li>Node.js</li>
+            <li>Express</li>
+            <li>PostgreSQL</li>
+            <li>API Design</li>
+          </ul>
+        </div>
+
+        <div class="skill">
+          <div class="logo">T</div>
+          <h4>Tools</h2>
+          <ul class="skill-list">
+            <li>Git</li>
+            <li>Docker</li>
+            <li>VS Code</li>
+            <li>Figma</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="contact-container">
+    <div class="contact-content">
+      <h2>Get in Touch</h2>
+      
+      <div class="contact-details">
+        <div class="contact-text">
+          <h3>Let's Work Together</h3>
+
+          <p>I'm always interested in new opportunities and collaboration. 
+            Whether you have a project in mind or just want chat about development, 
+            feel free to reach out.
+          </p>
+
+          <ul class="contact-list">
+            <li><a href="mailto:hello@developer.com" class="mail"><i class="fa-regular fa-envelope fa-lg" style="color: #74C0FC;"></i> hello@developer.com</a></li>
+            <li><a><i class="fa-solid fa-phone" style="color: #74C0FC;"></i> +1 (555) 123-4567</a></li>
+            <li><i class="fa-solid fa-location-dot" style="color: #74C0FC;"></i> Remote / Available Worldwide</li>
+          </ul>
+        </div>
+
+        <div class="contact-form">
+          <form class="form">
+            <input type="text" placeholder="Your Name">
+            <input type="email" placeholder="Your Email">
+            <input type="text" placeholder="Subject">
+            <textarea placeholder="Your Message"></textarea>
+            <button type="submit">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer-container">
+    <div class="footer-content">
+      <h3>Dev</h3>
+      <p>Building simple, elegant solutions for the web</p>
+      <p>&copy; 2026 Developer Portfolio. All rights reserved.</p>
+    </div>
+  </footer>
 </body>
 </html>
